@@ -1,6 +1,6 @@
 # Tyrus Essence
 
-![UTEC](assets/spotlight.png)
+![tyrus](assets/spotlight.png)
 
 Tienda en React, TypeScript, Vite, Tailwind CSS, Framer Motion y Lucide.
 
