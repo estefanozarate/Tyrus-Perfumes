@@ -1,0 +1,32 @@
+# Dependencias: se instalan con npm ci
+node_modules/
+
+# Build: se genera en el servidor con npm run build
+dist/
+*.local
+*.tsbuildinfo
+.vite/
+
+# Secretos y variables de entorno
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Registros
+*.log
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Material de referencia: la web no lo usa, sus versiones optimizadas están en public/
+/index_demo.html
+/logo.jpeg
+/img1.jpeg
+/img2.jpeg
+
