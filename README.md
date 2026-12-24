@@ -1,5 +1,7 @@
 # Tyrus Essence
 
+![UTEC](assets/spotlight.png)
+
 Tienda en React, TypeScript, Vite, Tailwind CSS, Framer Motion y Lucide.
 
 ```bash
